@@ -32,9 +32,3 @@ const myClient = new HttpClient() {
 }
 ```
 
-By default, the `HttpClient` can't actually do anything - you must register all middleware used by your application, including the middleware which actually performs the HttpRequest. For convenience, Hippity provides two default clients which you can extend - if you don't use them, they should be tree-shaken.
-
-| Client | PreConfigured Middleware |
-| ------ | -------------------------|
-| httpClient | |
-| jsonClient | |
